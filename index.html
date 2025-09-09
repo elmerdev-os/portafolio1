@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio — Inicio</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#06b6d4;
+      --glass: rgba(255,255,255,0.03);
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#071024);color:#e6eef6;line-height:1.5}
+    a{color:inherit;text-decoration:none}
+
+    /* NAV */
+    .nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:92%;max-width:1000px;display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:var(--glass);backdrop-filter:blur(6px);border-radius:999px;border:1px solid rgba(255,255,255,0.04);z-index:40}
+    .brand{font-weight:700;letter-spacing:0.4px}
+    .menu{display:flex;gap:18px}
+    .menu a{padding:8px 12px;border-radius:999px;font-weight:600;color:var(--muted);transition:all .18s}
+    .menu a:hover{color:#fff;background:rgba(255,255,255,0.03);transform:translateY(-2px)}
+
+    /* HERO */
+    .container{max-width:1000px;margin:140px auto 40px;padding:0 18px}
+    .hero{display:flex;gap:32px;align-items:center}
+    .hero-left{flex:1}
+    .name{font-size:28px;margin:0}
+    .subtitle{color:var(--muted);margin:8px 0 18px}
+    .cta{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#042027;font-weight:700}
+
+    /* Projects */
+    .projects{margin-top:48px}
+    .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:var(--radius);border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:0 0 8px}
+    .card p{margin:0 0 12px;color:var(--muted);font-size:14px}
+    .card .links{display:flex;gap:8px}
+    .btn-small{padding:8px 10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.06);font-weight:600}
+
+    /* Contact */
+    .contact{margin:64px 0;padding:20px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+    .contact-list{display:flex;flex-direction:column;gap:10px}
+    .contact a{display:inline-flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.02)}
+    .muted{color:var(--muted)}
+
+    /* footer */
+    footer{color:var(--muted);text-align:center;padding:28px 8px}
+
+    /* responsive */
+    @media (max-width:720px){
+      .hero{flex-direction:column;align-items:flex-start}
+      .nav{padding:8px 12px}
+      .menu{display:none}
+      .mobile-toggle{display:inline-flex}
+    }
+    .mobile-toggle{display:none}
+
+    /* smooth scroll active */
+    html{scroll-behavior:smooth}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">ELMERDEV</div>
+    <div class="menu">
+      <a href="#inicio">Inicio</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="mobile-toggle" aria-label="menu">☰</button>
+  </nav>
+
+  <main class="container">
+    <section id="inicio" class="hero" aria-label="inicio">
+      <div class="hero-left">
+        <h1 class="name">SILVIO ELMER</h1>
+        <p class="subtitle">Fullstack  Developer — Spring Boot - node js • React • PostgreSQL</p>
+        <a class="cta" href="#projects">Ver proyectos</a>
+      </div>
+
+    </section>
+
+    <section id="projects" class="projects" aria-label="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+        <h3>Sistema de Gestión Médica</h3>
+        <p class="muted">
+            Plataforma integral desarrollada con Spring Boot, PostgreSQL y Angular para la administración de pacientes, médicos, citas y tratamientos.
+            Implementa CRUD completo con relaciones entre entidades, uso de Lombok, DTOs, excepciones personalizadas, genéricos, mapeadores, y seguridad con Spring Security y JWT.
+        </p>
+        <div class="links">
+            <a class="btn-small" href="https://github.com/silvioeldiv/Sistema-de-Gesti-nM-dica">GitHub</a>
+        </div>
+        </article>
+
+
+      <article class="card">
+        <h3>Sistema de Gestión de Ventas e Inventario</h3>
+        <p class="muted">
+          API REST desarrollada con <strong>Spring Boot</strong>, autenticación con 
+          <strong>Spring Security y JWT</strong>, persistencia con 
+          <strong>JPA/Hibernate</strong> y base de datos <strong>PostgreSQL</strong>. 
+          Incluye manejo de <strong>DTOs</strong>, control de <strong>excepciones</strong>, 
+          patrones como <strong>Singleton</strong>, pruebas unitarias con 
+          <strong>JUnit y Mockito</strong>. Desplegada en <strong>Heroku/Vercel</strong>.
+        </p>
+        <div class="links">
+          <a class="btn-small" href="https://github.com/silvioeldiv/SIstemaInventario">GitHub</a>
+        </div>
+      </article>
+
+<!-- Proyecto Scrum Project Manager -->
+<article class="card">
+  <h3>Scrum Project Manager</h3>
+  <p class="muted">
+    Aplicación completa para la <strong>gestión de proyectos con metodología Scrum</strong>, desarrollada con 
+    <strong>Spring Boot</strong> en el backend y <strong>Angular</strong> en el frontend.
+  </p>
+
+  <ul class="tech-details">
+    <li>Backend con <strong>Spring Boot</strong> y base de datos <strong>MySQL</strong>.</li>
+    <li>API RESTful para registrar sprints, tareas e historias de usuario con seguimiento del progreso.</li>
+    <li>Seguridad con <strong>Spring Security</strong> y <strong>JWT</strong>.</li>
+    <li>Validaciones con <strong>Bean Validation</strong> y manejo de excepciones globales.</li>
+    <li>Frontend con <strong>Angular</strong>, Angular Material y rutas protegidas.</li>
+    <li>Documentación de la API con <strong>Swagger</strong> y pruebas de endpoints con <strong>Postman</strong>.</li>
+  </ul>
+
+  <div class="links">
+    <a class="btn-small" href="https://github.com/silvioeldiv/ProjGeScrum">GitHub</a>
+  </div>
+</article>
+
+<!-- Proyecto Belleza App -->
+<article class="card">
+  <h3>Belleza App</h3>
+  <p class="muted">
+    Sitio web moderno para <strong>servicios de belleza y estética</strong>, con diseño responsivo y experiencia de usuario optimizada.
+  </p>
+
+  <ul class="tech-details">
+    <li>Frontend con <strong>HTML, CSS y JavaScript</strong>.</li>
+    <li>Diseño adaptable a móviles y tablets.</li>
+    <li>Secciones interactivas y animaciones suaves.</li>
+  </ul>
+
+  <div class="links">
+    <a class="btn-small" href="https://bellezaapp.netlify.app/" target="_blank">Ver Demo</a>
+  </div>
+</article>
+
+<!-- Proyecto Dental Web -->
+<article class="card">
+  <h3>Dental Web</h3>
+  <p class="muted">
+    Página web informativa para un <strong>consultorio dental</strong>, diseñada para mostrar servicios, horarios y contacto.
+  </p>
+
+  <ul class="tech-details">
+    <li>Frontend con <strong>HTML, CSS y Bootstrap</strong>.</li>
+    <li>Secciones de servicios y testimonios.</li>
+    <li>Optimización SEO básica.</li>
+  </ul>
+
+  <div class="links">
+    <a class="btn-small" href="https://dentalweb1.netlify.app/" target="_blank">Ver Demo</a>
+  </div>
+</article>
+
+<!-- Proyecto Otorrino Web -->
+<article class="card">
+  <h3>Otorrino Web</h3>
+  <p class="muted">
+    Sitio web para un <strong>especialista en otorrinolaringología</strong>, con información clara sobre consultas y contacto.
+  </p>
+
+  <ul class="tech-details">
+    <li>Frontend con <strong>HTML, CSS y Bootstrap</strong>.</li>
+    <li>Diseño enfocado en usabilidad y confianza del paciente.</li>
+    <li>Integración con formularios de contacto.</li>
+  </ul>
+
+  <div class="links">
+    <a class="btn-small" href="https://otorrinoweb.netlify.app/" target="_blank">Ver Demo</a>
+  </div>
+</article>
+
+<!-- Proyecto LatAm Web -->
+<article class="card">
+  <h3>LatAm Web</h3>
+  <p class="muted">
+    Agencia digital enfocada en <strong>diseño y desarrollo web</strong> para pequeñas y medianas empresas en Latinoamérica.
+  </p>
+
+  <ul class="tech-details">
+    <li>Frontend con <strong>HTML, CSS y JavaScript</strong>.</li>
+    <li>Diseño profesional y minimalista.</li>
+    <li>Secciones de servicios, portafolio y contacto.</li>
+  </ul>
+
+  <div class="links">
+    <a class="btn-small" href="https://latamweb.netlify.app/" target="_blank">Ver Demo</a>
+  </div>
+</article>
+
+
+      </div>
+    </section>
+
+    <!--<section id="contact" class="contact" aria-label="contact">
+      <h2>Contact</h2>
+      <p class="muted">Escríbeme — reemplaza los enlaces por tus datos reales.</p>
+      <div class="contact-list">
+        <a href="mailto:tuemail@gmail.com">📧 tuemail@gmail.com</a>
+        <a href="https://www.linkedin.com/in/tu-perfil" target="_blank" rel="noopener">🔗 LinkedIn /tu-perfil</a>
+        <a href="https://wa.me/519XXXXXXXX" target="_blank" rel="noopener">📱 WhatsApp +51 9XXXXXXXX</a>
+      </div>
+    </section>
+  -->
+
+  </main>
+
+  <script>
+    // mobile toggle (simple)
+    const toggle = document.querySelector('.mobile-toggle');
+    const menu = document.querySelector('.menu');
+    toggle && toggle.addEventListener('click', ()=>{
+      if(menu.style.display === 'flex') menu.style.display = 'none';
+      else menu.style.display = 'flex';
+    });
+
+    document.addEventListener('contextmenu', e => e.preventDefault());
+
+document.addEventListener('keydown', function(e) {
+  if(e.keyCode == 123 || // F12
+     (e.ctrlKey && e.shiftKey && (e.keyCode == 73 || e.keyCode == 74)) || // Ctrl+Shift+I/J
+     (e.ctrlKey && e.keyCode == 85)) { // Ctrl+U
+    e.preventDefault();
+    return false;
+  }
+});
+  </script>
+</body>
+</html>
